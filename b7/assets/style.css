@@ -6,6 +6,7 @@
 /* RESET CSS */
 body{
     margin: 0;
+    color: #334155;
 }
 *:not(i){
     font-family: "Be Vietnam Pro", sans-serif;
@@ -169,7 +170,7 @@ table{
     border: 1px solid #2222224a;
     display: none;
     position: absolute;
-
+    top: 100%;
 }
 
 .dropdown-wraper{
@@ -185,7 +186,7 @@ table{
 /* selector:pseudo-classes-name */
 .demo-text:hover{
     color: red;
-    font-size: 50px;
+    font-size: 100px;
     transition-duration: 2s;
 }
 
@@ -227,7 +228,7 @@ h1{
 h1::after{
     content: '';
     display: block;
-    width: fit-content;
+    width: 80px;
     height: 4px;
     border-radius: 4px;
     background-color: #00c2c5;

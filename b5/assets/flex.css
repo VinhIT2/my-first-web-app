@@ -154,3 +154,12 @@
 .gap-x-3{
     column-gap: 12px;
 }
+.gap-x-6{
+    column-gap: 24px;
+}
+.gap-x-10{
+    column-gap: 40px;
+}
+.margin-r100{
+    margin-right:  100px;
+}
