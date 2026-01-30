@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            background-color: #e5e5e5;
+        }
+        .register-form{
+            width: 400px;
+            padding: 24px;
+            border-radius: 12px;
+            background-color: white;
+            color: #555;
+        }
+        .text-center{
+            text-align: center;
+        }
+        .register-form .text{
+            display: block;
+            font-weight: bold;
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+        .register-form .text-input, .select-input{
+            padding: 12px;
+            width: 100%;
+            border-radius: 4px;
+            border: 1px solid #979797;
+        }
+        .register-form div{
+            margin-bottom: 12px;
+        }
+        
+        .btn-success{
+            background-color: #28a745;
+            color: white;
+            border: 1px solid #28a745;
+            cursor: pointer;
+  
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <form action="https://www.google.com/" method="post" class="register-form ">
+            <h3 class="text-center">Form Đăng Ký</h3>
+            <div>
+                <label for="name" class="text">Họ tên:</label>
+                <input type="text" name="ten" id="name" class="text-input" required placeholder="Họ và tên">
+            </div>
+            <div>
+                <label for="Email" class="text">Email:</label>
+                <input type="email" name="mail" id="Email" class="text-input" required placeholder="Email đăng ký">
+            </div>
+            <span class="text">Giới tính:</span>
+            <div>
+                <input type="radio" name="gender" id="male" value="0">
+                <label for="male">Nam</label>
+            </div>
+            <div>
+                <input type="radio" name="gender" id="female" value="1"> <label for="female">Nữ</label>
+            </div>
+            <span class="text">Sở thích:</span>
+            <div>
+                <input type="checkbox" name="doc" id="sach"> <label for="sach">Đọc sách</label>
+            </div>
+            <div>
+                <input type="checkbox" name="choi" id="thethao"> <label for="thethao">Chơi thể thao</label>
+            </div>
+            <span class="text">Chọn quốc gia:</span>
+            <div>
+                <select class="select-input" name="co" id="quocgia">
+                    <option value="vn">Việt Nam</option>
+                    <option value="us">Hoa Kỳ</option>
+                    <option value="jp">Nhật Bản</option>
+                </select>
+            </div>
+            <div>
+                <button class="btn-success text-input">Đăng ký</button> 
+                <!-- nút button tự căn giữa -->
+            </div>
+
+
+        </form>
+    </div>
+</body>
+</html>

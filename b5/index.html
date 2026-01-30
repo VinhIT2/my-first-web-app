@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+    <style>
+        .register-form{
+            width: 420px;
+            padding: 16px 14px;
+            margin: auto;
+            background-color: white;
+            border-radius: 6px;
+        }
+        body{
+            background-color: #979797;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        *{
+            box-sizing: border-box;
+        }
+        .head-sign{
+            margin-top: 24px;
+            margin-bottom: 12px;
+        }
+        .text-center{
+            text-align: center;
+        }
+        div{
+            margin-bottom: 8px;
+        }
+        .text-input{
+            display: block;
+            background-color: gainsboro;
+            padding: 14px;
+            width: 100%;
+            border: 1px solid #555;
+            border-radius: 3px;
+            margin-bottom: 16px;
+            font-size: 12px;
+            font-weight: normal;
+        }
+        .text{
+            display: inline-block;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+        .submit-form{
+            background-color: green;
+            text-align: center;
+            font-size: 16px;
+            color: white;
+            cursor: pointer;
+            margin: 18px 0;
+        }
+        .button-div{
+            display: flex;
+            width: 100%;
+            box-sizing: content-box;
+        }
+        .button-fb{
+            background-color: rgb(51, 117, 223);
+            width: 50%;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+            margin-right: 60px;
+            padding: 14px;
+        }
+        .button-gg{
+            background-color: azure;
+            width: 50%;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <form action="https://www.youtube.com/" method="post" class="register-form">
+        <div class="head-sign text-center">
+        </div>
+        <div>
+            <label for="sign" class="text">Tên người dùng</label>
+            <input type="text" name="dangnhap" id="sign" placeholder="NHẬP TÊN NGƯỜI DÙNG" required class="text-input">
+        </div>
+        <div>
+            <label for="pass" class="text">Mật khẩu</label>
+            <input type="password" name="matkhau" id="pass" placeholder="NHẬP MẬT KHẨU" required class="text-input">
+        </div>
+        <div>
+            <input type="checkbox" name="tich" id="box"> <label for="box" style="font-size: 18px;">Lưu đăng nhập</label>
+        </div>
+        <div class="button-div">
+            <button  type="button" class="button-fb">Facebook</button>
+            <button type="button" class="button-gg">Google</button>
+        </div>
+        <div>
+            <button type="submit" class="submit-form text-input">Đăng nhập</button>
+        </div>
+    </form>
+</body>
+</html>
+=======
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./assets/flex.css">
+    <link rel="stylesheet" href="./assets/style.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="container-fluid top-header">
+            <div class="container">
+                <div class="d-flex flex-wrap items-center justify-between py-3">
+                    <div class="header-logo">
+                        <a href="#">
+                            <img src="./assets/images/header-logo-v2.svg" alt="company-logo">
+                        </a>
+                    </div>
+
+                    <nav class="navigator">
+                        <ul class="nav-list d-flex my-0">
+                            <li class="nav-item"><a class="nav-link" href="#">TRANG CHỦ</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#">TẬP LUYỆN</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#">TƯ VẤN</a></li>
+                            <li class="nav-item"><a class="nav-link active" href="#">CỬA HÀNG</a></li>
+                        </ul>
+                    </nav>
+
+                    <div class="header-actions d-flex">
+                        <button class="d-flex items-center gap-x-2 bg-white header-btn">
+                            <img src="./assets/images/user-active.svg" alt="">
+                            <span>Đăng nhập</span>
+                        </button>
+                        <button class="d-flex items-center gap-x-2 bg-primary-300 text-white header-btn rounded-xl">
+                            <span>Tải ứng dụng</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid bottom-header bg-primary">
+            <div class="container">
+                <div class="d-flex py-2 items-center justify-between">
+                   <ul class="d-flex items-center gap-x-6 list-style-type-none my-0 px-0 ">
+                    <li>
+                        <a href="#" class="d-flex items-center gap-x-1 text-white text-decoration-none text-sm">
+                            <img src="./assets/images/header-bottom-icon-1.svg" alt="">
+                            <span>Thiết bị chăm sóc sức khỏe</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="d-flex items-center gap-x-1 text-white text-decoration-none text-sm">
+                            <img src="./assets/images/header-bottom-icon-2.svg" alt="">
+                            <span>Thiết bị tập luyện</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="d-flex items-center gap-x-1 text-white text-decoration-none text-sm">
+                            <img src="./assets/images/header-bottom-icon-3.svg" alt="">
+                            <span>Thực phẩm chức năng</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="d-flex items-center gap-x-2 text-white text-decoration-none text-sm">
+                            <img src="./assets/images/header-bottom-icon-4.svg" alt="">
+                            <span>Phụ kiện - trang phục</span>
+                        </a>
+                    </li>
+                   </ul>
+                   <ul class="d-flex items-center gap-x-3 list-style-type-none my-0 px-0">
+                    <li class="input-search bg-white rounded-xl my-0 px-0">
+                        <input type="text" placeholder="Tim kiem san pham...">
+                        <img src="./assets/images/look-up-icon.svg" alt="">
+                    </li>
+                    <li class="cart-block d-flex items-center gap-x-2 text-white text-sm">
+                            <img src="./assets/images/bag-white.svg" alt="">
+                            <span>Giỏ hàng</span>
+                    </li>
+                   </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section>
+        
+    </section>
+    <!-- BANNER -->
+    <!-- FEATURES -->
+    <!-- FEATURES 2-->
+    <!-- FOOTER-->
+</body>
+
+</html>
+
+<!-- sm => small
+md => medium
+lg => large
+xl => extra large
+xxl => extra extra large -->
+>>>>>>> fd264e8 (Initial commit)
